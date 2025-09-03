@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "278059945486",
+    "project_id": "graduation-project-6ab3a",
+    "storage_bucket": "graduation-project-6ab3a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:278059945486:android:fd96d2d91fde24e845f65f",
+        "android_client_info": {
+          "package_name": "com.example.graduation_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQMDMdavAp9XCUol2gw05sci76uW1_nUI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

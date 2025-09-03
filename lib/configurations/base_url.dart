@@ -1,0 +1,1 @@
+const baseUrl = 'https://dms.kodiee.online/api';

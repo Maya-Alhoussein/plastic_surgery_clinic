@@ -1,0 +1,58 @@
+
+
+
+import 'package:flutter/material.dart';
+import 'package:get/get.dart';
+
+import 'Settings.dart';
+
+class SettingsScreen extends StatelessWidget {
+
+  static final SettingsController controller = Get.put(SettingsController());
+
+  const SettingsScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text('Settings'.tr),),
+      body: GetBuilder<SettingsController>(
+        init: controller,
+        builder: (controller) {
+          return ListView(
+            children: [
+              SwitchListTile(
+                  value: SettingsController.theme,
+                  onChanged: (v){
+                    controller.changeTheme();
+                  },
+                  activeColor: Colors.red,
+                  title: Text(
+                    SettingsController.theme ?
+                      'Dark'.tr :
+                      'Light'.tr
+                  ),
+                  subtitle: Text('Theme'.tr),
+                  secondary: Icon(
+                      SettingsController.theme ?
+                      Icons.nightlight_outlined:
+                      Icons.sunny
+                  ),
+              ),
+              SwitchListTile(
+                value: SettingsController.isEn,
+                onChanged: (v){
+                  controller.changeLanguage();
+                },
+                activeColor: Colors.red,
+                title: Text('English'.tr),
+                subtitle:Text('Language'.tr),
+                secondary: const Icon(Icons.translate),
+              ),
+            ],
+          );
+        }
+      ),
+    );
+  }
+}
